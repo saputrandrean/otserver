@@ -1,0 +1,6 @@
+@otserver_HostAddress = http://localhost:5146
+
+GET {{otserver_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
